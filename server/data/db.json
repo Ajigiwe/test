@@ -1,0 +1,118 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "created_at": "2026-07-09T04:19:56.729Z",
+      "name": "Aurora Wireless Headphones",
+      "category": "Audio",
+      "description": "Over-ear wireless headphones with active noise cancellation and 30h battery life.",
+      "price": 149.99,
+      "image": "https://picsum.photos/seed/headphones/600/600",
+      "stock": 25
+    },
+    {
+      "id": 2,
+      "created_at": "2026-07-09T04:19:56.730Z",
+      "name": "Nimbus Mechanical Keyboard",
+      "category": "Keyboards",
+      "description": "Hot-swappable mechanical keyboard with RGB and tactile switches.",
+      "price": 89,
+      "image": "https://picsum.photos/seed/keyboard/600/600",
+      "stock": 40
+    },
+    {
+      "id": 3,
+      "created_at": "2026-07-09T04:19:56.731Z",
+      "name": "Lumen Smart Lamp",
+      "category": "Lighting",
+      "description": "Dimmable smart desk lamp with app control and warm-to-cool light.",
+      "price": 34.5,
+      "image": "https://picsum.photos/seed/lamp/600/600",
+      "stock": 60
+    },
+    {
+      "id": 4,
+      "created_at": "2026-07-09T04:19:56.731Z",
+      "name": "Pulse Fitness Tracker",
+      "category": "Wearables",
+      "description": "Water-resistant fitness band with heart-rate and sleep tracking.",
+      "price": 59.99,
+      "image": "https://picsum.photos/seed/tracker/600/600",
+      "stock": 30
+    },
+    {
+      "id": 5,
+      "created_at": "2026-07-09T04:19:56.731Z",
+      "name": "Terra Travel Backpack",
+      "category": "Travel",
+      "description": "30L water-repellent backpack with laptop sleeve and USB port.",
+      "price": 72,
+      "image": "https://picsum.photos/seed/backpack/600/600",
+      "stock": 18
+    },
+    {
+      "id": 6,
+      "created_at": "2026-07-09T04:19:56.731Z",
+      "name": "Echo Bluetooth Speaker",
+      "category": "Audio",
+      "description": "Compact portable speaker with 360° sound and 12h playback.",
+      "price": 45,
+      "image": "https://picsum.photos/seed/speaker/600/600",
+      "stock": 50
+    }
+  ],
+  "reviews": [],
+  "users": [
+    {
+      "id": 1,
+      "name": "Emmanuel Atio",
+      "email": "minatoflash82@gmail.com",
+      "password": "46c0d1af18b649342c907601bdb295f4c0c96b24b3b140b54a4a8df3fc9e786d",
+      "created_at": "2026-07-12T15:17:31.822Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "customer_name": "Emmanuel Atio",
+      "customer_email": "minatoflash82@gmail.com",
+      "coupon_code": null,
+      "discount": 0,
+      "total": 34.5,
+      "created_at": "2026-07-12T15:18:08.410Z"
+    }
+  ],
+  "orderItems": [
+    {
+      "id": 1,
+      "order_id": 1,
+      "product_id": 3,
+      "name": "Lumen Smart Lamp",
+      "price": 34.5,
+      "quantity": 1
+    }
+  ],
+  "coupons": [
+    {
+      "code": "SAVE10",
+      "type": "percent",
+      "value": 10,
+      "expires_at": null
+    },
+    {
+      "code": "WELCOME5",
+      "type": "fixed",
+      "value": 5,
+      "expires_at": null
+    }
+  ],
+  "seq": {
+    "products": 6,
+    "reviews": 0,
+    "users": 1,
+    "orders": 1,
+    "order_items": 1,
+    "coupons": 2
+  }
+}
